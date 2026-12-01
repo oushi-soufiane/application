@@ -1,0 +1,29 @@
+CLIENT: _id_client, nom_client, prenom_client, telephone_client
+PASSER, 1N CLIENT, 11 VENTE
+VENTE: _id_vente, date_vente
+CONTENIR, 1N VENTE, 0N MEDICAMENT: quantite_vendue, prix_unitaire
+MEDICAMENT: _id_medicament, nom_medicament, prix, quantite_stock, seuil_minimal
+
+:
+:
+ENREGISTRER, 11 VENTE, 0N PHARMACIEN
+:
+COMPORTER, 1N APPROVISIONNEMENT, 0N MEDICAMENT: quantite_recue
+
+:
+:
+PHARMACIEN: _id_pharmacien, login_pharmacien, mot_de_passe
+COMMANDER, 0N PHARMACIEN, 11 APPROVISIONNEMENT
+APPROVISIONNEMENT: _id_approvisionnement, date_reception
+
+:
+:
+:
+:
+EFFECTUER, 0N FOURNISSEUR, 11 APPROVISIONNEMENT
+
+:
+:
+:
+:
+FOURNISSEUR: _id_fournisseur, nom_fournisseur, telephone_fournisseur, adresse_fournisseur

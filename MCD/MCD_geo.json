@@ -1,0 +1,47 @@
+{
+  "width": 663,
+  "height": 514,
+  "cx": [
+    [ "CLIENT", 64 ],
+    [ "PASSER", 183 ],
+    [ "VENTE", 287 ],
+    [ "CONTENIR", 426 ],
+    [ "MEDICAMENT", 580 ],
+    [ "ENREGISTRER", 287 ],
+    [ "COMPORTER", 580 ],
+    [ "PHARMACIEN", 287 ],
+    [ "COMMANDER", 426 ],
+    [ "APPROVISIONNEMENT", 580 ],
+    [ "EFFECTUER", 580 ],
+    [ "FOURNISSEUR", 580 ]
+  ],
+  "cy": [
+    [ "CLIENT", 68 ],
+    [ "PASSER", 68 ],
+    [ "VENTE", 68 ],
+    [ "CONTENIR", 68 ],
+    [ "MEDICAMENT", 68 ],
+    [ "ENREGISTRER", 177 ],
+    [ "COMPORTER", 177 ],
+    [ "PHARMACIEN", 269 ],
+    [ "COMMANDER", 269 ],
+    [ "APPROVISIONNEMENT", 269 ],
+    [ "EFFECTUER", 353 ],
+    [ "FOURNISSEUR", 454 ]
+  ],
+  "shift": [
+    [ "PASSER,CLIENT,0", 0 ],
+    [ "PASSER,VENTE,0", 0 ],
+    [ "CONTENIR,VENTE,0", 0 ],
+    [ "CONTENIR,MEDICAMENT,0", 0 ],
+    [ "ENREGISTRER,VENTE,0", 0 ],
+    [ "ENREGISTRER,PHARMACIEN,0", 0 ],
+    [ "COMPORTER,APPROVISIONNEMENT,0", 0 ],
+    [ "COMPORTER,MEDICAMENT,0", 0 ],
+    [ "COMMANDER,PHARMACIEN,0", 0 ],
+    [ "COMMANDER,APPROVISIONNEMENT,0", 0 ],
+    [ "EFFECTUER,FOURNISSEUR,0", 0 ],
+    [ "EFFECTUER,APPROVISIONNEMENT,0", 0 ]
+  ],
+  "ratio": []
+}
